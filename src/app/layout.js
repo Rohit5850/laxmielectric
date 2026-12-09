@@ -53,7 +53,8 @@ export const metadata = {
     ICBM: `${site.geo.lat}, ${site.geo.lng}`,
   },
   // Google Search Console verification code yahan daalo:
-  // verification: { google: "xxxxxxxx" },
+  verification: { google: "wgB1OjDqTCXyn1wLIcxo9QSnJJI4-n57lgrTippwG-g" },
+  
 };
 
 export const viewport = {
