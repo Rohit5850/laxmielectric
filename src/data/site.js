@@ -8,13 +8,13 @@ export const site = {
   parent: "Laxmi Hardware",
   tagline: "Varanasi ka Premium Electrician Service",
   // Apna domain daalo (bina last slash ke)
-  url: "https://www.laxmielectricvaranasi.in",
+  url: "https://laxmielectric-dun.vercel.app",
 
   // ⚠️ Apna asli number daalo
   phoneDisplay: "+91 83196 50439",
   phone: "+918319650439", // tel: link ke liye
   whatsapp: "918319650439", // country code ke saath, bina + ke
-  email: "booking@laxmielectricvaranasi.in",
+  email: "rohitsingh83196@gmail.com",
 
   // Office / base location (Google Business Profile jaisa hi likho — NAP same hona chahiye)
   address: {
